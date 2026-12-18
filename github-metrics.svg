@@ -34,10 +34,10 @@
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -71,14 +71,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="350.67842079049666" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="350.67842079049666" y="0" width="37.92166537496709" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="388.6000861654638" y="0" width="32.33910062418617" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="420.9391867896499" y="0" width="14.81877401189593" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="435.7579608015459" y="0" width="9.615661710985911" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="445.3736225125318" y="0" width="9.41699914081825" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="454.79062165335006" y="0" width="3.1605356308107884" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="457.95115728416084" y="0" width="2.0488427158391844" height="8" fill="#e38c00"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="349.6441612512047" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="349.6441612512047" y="0" width="38.2869828071184" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="387.9311440583231" y="0" width="32.24372257600946" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="420.1748666343326" y="0" width="14.775068846497197" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="434.9499354808298" y="0" width="10.466824760016184" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="445.416760240846" y="0" width="9.389225486622646" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="454.8059857274686" y="0" width="3.1512142299727506" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="457.9571999574414" y="0" width="2.042800042558665" height="8" fill="#e38c00"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
